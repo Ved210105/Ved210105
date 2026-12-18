@@ -26,7 +26,7 @@ The source for the first three is private. I'm happy to walk through it in a cal
 ## Experience
 
 - **360VRFX**, Software Engineer · Jan 2026 – present. I lead three developers on a reusable Unity mixed-reality framework for Meta Quest, and build OpenXR runtime features in C#, C++ and Java.
-- **Fusion VR**, Software Engineer · May 2025 – Jan 2026. Optimised Unity apps for Quest 2/3 to 120 FPS, and built a real-time multi-user system for 20 concurrent users with 30% lower latency.
+- **Fusion VR**, Software Engineer · May 2025 – Jan 2026. Optimised Unity apps for Quest 2/3 to 120 FPS, and built a real-time multi-user system for 20 concurrent users.
 - **Aura Interact**, Software Engineer · Apr 2024 – Jul 2024. Built a UAV simulation engine on Unity DOTS/ECS, running at 120 FPS on Quest 2.
 
 ## Skills
@@ -43,4 +43,4 @@ The source for the first three is private. I'm happy to walk through it in a cal
 - *Multiplayer detachable FPV controllers for UAV simulation and training in VR*: Indian Patent App. 202421090807 A, published in Journal 21/2025
 - Unity Certified Associate: Game Developer
 
-**Education:** B.Tech in Computer Science, Pandit Deendayal Energy University (PDEU), 2022 – 2026, CGPA 8.889/10
+**Education:** B.Tech in Computer Engineering, Pandit Deendayal Energy University (PDEU), 2022 – 2026, CGPA 8.889/10
