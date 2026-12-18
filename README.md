@@ -4,7 +4,7 @@
 
 I build standalone VR training and real-time XR for Meta Quest in Unity and C#. Software Engineer at 360VRFX, co-inventor on two published Indian patent applications in XR, and winner of XR Hackathon India.
 
-[LinkedIn](https://linkedin.com/in/vedsuthar21) · [sutharved2101@gmail.com](mailto:sutharved2101@gmail.com)
+**[Portfolio](https://ved210105.github.io)** · [LinkedIn](https://linkedin.com/in/vedsuthar21) · [sutharved2101@gmail.com](mailto:sutharved2101@gmail.com)
 
 ## Selected XR projects
 
