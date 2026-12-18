@@ -43,4 +43,4 @@ The source for the first three is private. I'm happy to walk through it in a cal
 - *Multiplayer detachable FPV controllers for UAV simulation and training in VR*: Indian Patent App. 202421090807 A, published in Journal 21/2025
 - Unity Certified Associate: Game Developer
 
-**Education:** B.Tech in Computer Engineering, Pandit Deendayal Energy University (PDEU), 2022 – 2026, CGPA 8.889/10
+**Education:** B.Tech in Computer Engineering, Pandit Deendayal Energy University (PDEU), 2022 – 2026, CGPA 8.889/10.
