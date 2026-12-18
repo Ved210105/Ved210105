@@ -1,133 +1,46 @@
-# 👨‍💻 Ved Suthar
+# Ved Suthar
 
-🎓 **Final-year CS Engineer, PDEU, Gandhinagar** (CGPA 8.889/10 · Expected 2026)
-🤖 Applied AI Engineer | 🧠 Agentic Systems & LLM/RAG | ☁️ Backend & Cloud Engineer | 📜 2× Patent Holder
-🌐 [LinkedIn](https://linkedin.com/in/vedsuthar21) • 🧑‍💻 [GitHub](https://github.com/Ved210105) • 📧 [Email](mailto:sutharved2101@gmail.com) • 📱 +91-93165 08311
+**Unity VR/XR Developer** · Gandhinagar, India · open to relocating
 
----
+I build standalone VR training and real-time XR for Meta Quest in Unity and C#. Software Engineer at 360VRFX, co-inventor on two published Indian patent applications in XR, and winner of XR Hackathon India.
 
-## 🚀 About Me
+[LinkedIn](https://linkedin.com/in/vedsuthar21) · [sutharved2101@gmail.com](mailto:sutharved2101@gmail.com)
 
-I'm a CS engineer specializing in **applied AI** — agentic systems, LLM/RAG, and production ML pipelines — backed by strong, modular Python and backend/cloud engineering.
+## Selected XR projects
 
-📍 Final-year student at **Pandit Deendayal Energy University (PDEU)**, Computer Science.
-🔍 I design, test, and deploy autonomous AI features end-to-end on **AWS** using **Docker** and **Terraform**, owning workstreams from design to deployment in Agile teams.
-🛠️ Currently building agentic **LangGraph** systems with RAG, NL-to-SQL, and an evaluation harness — aimed at the Data/Analytics/Reporting problem space.
-📜 Holder of **two Indian patents** in distributed real-time data systems, and a **national AI-hackathon winner**.
+| Project | What it does | Measured result |
+| --- | --- | --- |
+| **XR UAV Training Simulator** | Standalone Quest 3 drone-pilot trainer: scored 10-gate course, collision tracking, debrief, and LAN co-op where an instructor can watch live stats and restart or abort a run | 38 → 72 FPS on Quest 3 (USB connected) |
+| **Robotic HMI** | Mixed-reality robot-arm training: guided tutorial, timed pick-and-place on a conveyor, pass/fail feedback and results | 30 draw calls, 3.3 ms frame (Unity Editor) |
+| **Point-Cloud XR Viewer** | Octree streaming and level of detail for a 2.9M-point LiDAR scan of Delft, extending the open-source BA_PointCloud | 1.65M points per frame at 188 FPS (desktop editor) |
+| **Surgical Training XR** | Three-stage VR exercise for LISS plating, with snap-aligned instruments and implants | |
+| **AI Plant Identification** | On-device plant recognition in AR. Won XR Hackathon India, Phase 2 (top 10 of more than 2,000 teams) | 95% classification accuracy |
 
----
+The source for the first three is private. I'm happy to walk through it in a call.
 
-## 🛠️ What I Do
+## Open source
 
-- 🤖 **Build agentic AI systems** — LangGraph ReAct agents, RAG pipelines, NL-to-SQL, tool-calling & multi-step orchestration.
-- 🧰 **Engineer backend systems & APIs** — FastAPI, REST, microservices, Spring Boot, PostgreSQL, FAISS.
-- ☁️ **Deploy production ML/AI on the cloud** — AWS (EC2, S3, Lambda, ECS, RDS), Docker, Terraform, CI/CD.
-- 📊 **Build applied ML pipelines** — TinyML/TFLite on-device inference, transfer learning, model quantization.
-- 🕹️ **Design distributed real-time systems** — patented XR/point-cloud and multiplayer simulation architectures.
+- **[MeshLink](https://github.com/Ved210105/MeshLink)**: encrypted, serverless clipboard, files, calls and hotspot between your own devices. One Rust core shared by a desktop agent and a Kotlin Android app, with 112 automated tests and CI on Ubuntu, macOS and Android.
+- **[AR Hardware Inventory Scanner](https://github.com/Ved210105/AR-Hardware-Inventory-Scanner)**: Unity and Vuforia app that recognises equipment and counts it by category. Smart India Hackathon 2024 finalist project.
 
----
+## Experience
 
-## 🧠 Skills & Technologies
+- **360VRFX**, Software Engineer · Jan 2026 – present. I lead three developers on a reusable Unity mixed-reality framework for Meta Quest, and build OpenXR runtime features in C#, C++ and Java.
+- **Fusion VR**, Software Engineer · May 2025 – Jan 2026. Optimised Unity apps for Quest 2/3 to 120 FPS, and built a real-time multi-user system for 20 concurrent users with 30% lower latency.
+- **Aura Interact**, Software Engineer · Apr 2024 – Jul 2024. Built a UAV simulation engine on Unity DOTS/ECS, running at 120 FPS on Quest 2.
 
-### 💻 Languages
-`Python` `Java` `C#` `C++` `SQL` `Bash`
+## Skills
 
-### 🤖 AI / ML & GenAI
-LLMs · Generative AI · RAG · Prompt Engineering · **LangGraph** · AutoGen (familiar) · Google ADK (familiar) · PyTorch · TensorFlow · TFLite · OpenCV · Transfer Learning · Model Quantization
+- **XR and Unity:** Unity 6, URP, DOTS/ECS, OpenXR, Meta XR SDK, Meta Quest 2/3, passthrough, spatial anchors, ARCore, Netcode for GameObjects, Photon PUN2
+- **Performance and graphics:** frame-time profiling, draw-call reduction, GPU instancing, LOD, HLSL, point-cloud rendering
+- **Architecture:** SOLID, ScriptableObject architecture, event-driven systems, state machines, dependency injection
+- **Languages:** C#, Python, Java, C++, SQL, TypeScript
+- **AI, backend and cloud:** LangGraph, RAG, TensorFlow Lite, OpenCV, FastAPI, PostgreSQL, AWS, Docker, Terraform, GitHub Actions
 
-### 🔗 Agentic & Orchestration
-Agentic design patterns · ReAct · Tool-calling · Multi-step orchestration · Workflow automation · NL-to-SQL · Autonomous AI features
+## Patent applications and certification
 
-### 🧰 Backend & Data
-Python · Java · FastAPI · REST APIs · Microservices · Spring Boot · PostgreSQL · SQLite · FAISS · ETL / Data Pipelines
+- *Real-time interaction with 3D point-cloud data in XR*: Indian Patent App. 202521085951 A, published in Journal 16/2026
+- *Multiplayer detachable FPV controllers for UAV simulation and training in VR*: Indian Patent App. 202421090807 A, published in Journal 21/2025
+- Unity Certified Associate: Game Developer
 
-### ☁️ Cloud, DevOps & MLOps
-AWS (EC2 · S3 · Lambda · ECS · RDS) · Docker · Terraform · CloudFormation (familiar) · Kubernetes (learning) · CI/CD · Jenkins · GitHub Actions · Git · Evaluation/MLOps
-
-### 📋 Practices
-Agile · Jira · Modular & maintainable code · Unit testing · Peer review · Secure coding · Technical documentation · Stakeholder communication
-
----
-
-## 💼 Experience
-
-- **360VRFX** — (MR) Software & AI Engineer · *Jan 2025 – Present*
-  Designed and maintained modular Python AI components and automated ML-inference workflows (clash detection, dimensional verification) running sub-100ms in production. Containerized & deployed on AWS with Docker + CI/CD (Jenkins, Git) — cut release cycle time by 35%.
-
-- **Fusion VR** — Software Engineer · *May 2024 – Jan 2025*
-  Owned individual workstreams end-to-end in an Agile team; architected a 20-user real-time distributed system (Java/C#) achieving 30% latency reduction; automated CI/CD for +30% productivity.
-
-- **Aura Interact** — Software Engineer · *Apr 2024 – Jul 2024*
-  Built real-time data-processing and simulation pipelines (98% accuracy, sub-20ms) on Unity DOTS/ECS at 120 FPS.
-
----
-
-## 🏆 Career Highlights
-
-- 📜 **Two Granted/Published Indian Patents**
-  - *Real-Time 3D Point-Cloud Interaction in XR* — App. No. 202521085951 A (Journal 16/2026)
-  - *Multiplayer UAV Training Simulator* — Patent 202421090807 A (first XR patent from PDEU)
-- 🥇 **Winner** — XR Hackathon India, Phase 2 (Top 10 / 2000+ teams)
-- 🥈 **Finalist** — Smart India Hackathon 2024
-- 🧩 **Unity Certified Associate: Game Developer** — 604/700 (Top 5% globally)
-- ☁️ **AWS Certified Cloud Practitioner** — In Progress (2026)
-
----
-
-## 📌 Featured Projects
-
-### 🔹 Agentic Analytics & Reporting Assistant
-**Tech:** Python · LangGraph · RAG · FAISS · NL-to-SQL · FastAPI · Docker · AWS Lambda · Terraform
-- Built a LangGraph agent (ReAct loop) orchestrating three modular tools — FAISS RAG retrieval, read-only NL-to-SQL over an analytics database, and a calculator — to autonomously answer reporting questions and cite sources.
-- Engineered modular, testable Python components (retriever, tools, agent graph, typed config) with a provider-agnostic LLM layer (OpenAI/Anthropic) and an evaluation harness scoring answer grounding.
-- Containerized as an AWS Lambda image, provisioned end-to-end with Terraform (ECR + Lambda + HTTPS endpoint); GitHub Actions CI runs lint, unit tests, and image build on every push.
-
-### 🔹 AI Plant Identification System — XR Hackathon India Winner (Top 10 / 2000+)
-**Tech:** Python · TensorFlow Lite · GenAI · ARCore · Firebase
-- Built an end-to-end on-device ML pipeline (MobileNetV2 transfer learning + TFLite) at 95% classification accuracy.
-- Integrated a Generative-AI diagnosis module and a Firebase/REST geospatial data pipeline.
-
-### 🔹 Real-Time 3D Point-Cloud Interaction in XR *(Patent App. 202521085951 A)*
-**Tech:** Python · Parallel Compute · GPU
-- Co-invented a three-stage clean → align → compress pipeline processing massive 3D point-cloud datasets via multithreaded parallel processing, distributed compute, and GPU instancing for real-time, high-volume data reduction.
-
-### 🔹 Multiplayer UAV Training Simulator *(Patent 202421090807 A — first XR patent from PDEU)*
-**Tech:** Java · Python · Photon
-- Patented a distributed real-time simulation for 8 concurrent users with predictive state synchronization; 30% latency reduction via delta compression and client-side prediction.
-
-### 🔹 [Hardware Inventory Management System](https://github.com/Ved210105/Hardware-Inventory-Management-System) — Smart India Hackathon 2024 Finalist
-**Tech:** Java · Node.js · PostgreSQL · WebSockets
-- Built a backend platform tracking 50+ devices in real time; RESTful API with role-based access control, audit logging, and WebSocket event streaming.
-
-### 🔹 Robotic Arm Programming Interface
-**Tech:** Java · Python · Unity
-- Built an engine translating motion-capture data into executable G/M-code control scripts (workflow automation), with a collaborative multi-user backend featuring version control and conflict resolution.
-
----
-
-## 📚 Education
-
-**Pandit Deendayal Energy University (PDEU)**, Gandhinagar, India
-B.Tech, Computer Science — CGPA 8.889/10 · Expected 2026
-*Coursework:* Data Structures & Algorithms · DBMS · Operating Systems · Computer Networks · Software Engineering · OOP · Machine Learning · Distributed Systems
-
-
-
----
-
-## 📬 Let's Connect
-
-💼 [LinkedIn](https://linkedin.com/in/vedsuthar21)
-📧 [sutharved2101@gmail.com](mailto:sutharved2101@gmail.com)
-🌐 [GitHub](https://github.com/Ved210105)
-
----
-
-## 💡 Fun Fact
-
-I believe in building solutions that *don't just work*, but make people say: **"Whoa, that's smart."**
-My passion lies at the intersection of **agentic AI, distributed systems, and real-world impact.**
-
----
-
-_Thanks for visiting my profile! Let's collaborate and create something meaningful 🚀_
+**Education:** B.Tech in Computer Science, Pandit Deendayal Energy University (PDEU), 2022 – 2026, CGPA 8.889/10
